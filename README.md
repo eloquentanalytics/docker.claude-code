@@ -45,7 +45,7 @@ This implementation positions Claude Code as a self-contained submodule:
 1. Add this repository as a submodule:
 
    ```bash
-   git submodule add https://github.com/yourusername/docker.claude-code.git claude-code-docker
+   git submodule add https://github.com/eloquentanalytics/docker.claude-code.git claude-code-docker
    git submodule update --init --recursive
    ```
 
